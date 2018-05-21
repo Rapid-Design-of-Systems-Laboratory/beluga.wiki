@@ -57,3 +57,20 @@ Coding new features
     d. `git push` Push any changes to **master** to the server.
     
     e. `git push origin :I#` Delete **I#** from the server. It will still remain in the history along with every individual commit to it that was pushed, but it won't be cluttering up the workspace.
+
+Running unit tests
+------------------
+
+It is essential to ensure all changes do not break existing features. To run unit tests, do
+
+```
+    $ python -m pytest
+```
+
+in the root directory. Some examples take quite some time to run. Run a faster version by
+
+```
+    $ python -m pytest beluga/
+```
+
+or running the `run_tests_lite.sh` shell script.
