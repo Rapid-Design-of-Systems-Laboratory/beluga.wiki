@@ -8,4 +8,4 @@ Set up a new Python virtual environment with
 
 Then install `beluga` in development mode in the new virtual environment with
 
-    $ pip install -e .
+    $ pip install -e . -r requirements.txt
