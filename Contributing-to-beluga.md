@@ -26,7 +26,7 @@ Setting up the Python development environment
 ```
     $ conda update conda
     $ conda update --all
-    $ python install -e .
+    $ pip install -e .
 ```
 
 Coding new features
