@@ -1,7 +1,7 @@
 Setting up the Python development environment
 ---------------------------------------------
 
-1. Install [anaconda](https://www.continuum.io/downloads/) with Python 3.x
+1. Install Python 3.6 (https://www.python.org/downloads/)
 
 2. Get the latest copy of `beluga`
 
