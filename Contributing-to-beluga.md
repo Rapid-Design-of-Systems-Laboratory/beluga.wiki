@@ -12,13 +12,13 @@ Setting up the Python development environment
 3. Set up a new Python virtual environment with
 
 ```
-    $ conda create -n beluga-dev-py36 python=3.6
+    $ conda create -n beluga-dev-py37 python=3.7
 ```
 
 4. Activate the virtual environment with
 
 ```
-    $ source activate beluga-dev-py36
+    $ source activate beluga-dev-py37
 ```
 
 5. Run the following commands in command line in the folder where you cloned the code
