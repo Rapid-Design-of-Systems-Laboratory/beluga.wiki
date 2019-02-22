@@ -1,41 +1,21 @@
-Setting up the Python development environment with Anaconda
+Installing development version of beluga
 -----------------------------------------------------------
 
-1. Install Anaconda Python 3.5+ (https://www.anaconda.com/distribution/). This guide assumes Python 3.7.
+1. Install Python 3.5+ (https://www.python.org/downloads/). This guide assumes Python 3.7.
 
-2. Get the latest copy of `beluga`
+2. Navigate to desired destination folder and get the latest copy of `beluga`:
 
 ```
     $ git clone https://github.com/Rapid-Design-of-Systems-Laboratory/beluga
 ```
 
-3. Set up a new Python 3.7 virtual environment with
+3. Install beluga with the following commands:
 
 ```
-    $ conda create -n beluga-dev-py37 python=3.7
-```
-
-4. a. On Linux and Mac OS machines, activate the virtual environment with
+    $ cd beluga
+    $ python3.7 -m pip install -e . --user
 
 ```
-    $ source activate beluga-dev-py37
-```
-
-4. b. Windows machines do not need to be sourced
-
-```
-    $ activate beluga-dev-py37
-```
-
-5. Run the following commands in command line in the folder where you cloned the code
-
-```
-    $ conda update conda
-    $ conda update --all
-    $ pip install -e .
-```
-
-Note that Anaconda is not required, so installation into development mode will be different on other environment managers.
 
 Coding new features
 -------------------
