@@ -1,7 +1,7 @@
 Installing development version of beluga
 -----------------------------------------------------------
 
-1. Install Python 3.5+ (https://www.python.org/downloads/). This guide assumes Python 3.7.
+1. Install Python 3.5+ (https://www.python.org/downloads/).
 
 2. Navigate to desired destination folder and get the latest copy of `beluga`:
 
