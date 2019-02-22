@@ -14,7 +14,6 @@ Installing development version of beluga
 ```
     $ cd beluga
     $ python3.7 -m pip install -e . --user
-
 ```
 
 Coding new features
