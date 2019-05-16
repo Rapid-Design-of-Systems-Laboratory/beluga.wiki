@@ -13,7 +13,7 @@ Installing development version of beluga
 
 ```
     $ cd beluga
-    $ python3 -m pip install -e . --user
+    $ python3 -m pip install -e .[dev] --user
 ```
 
 Coding new features
