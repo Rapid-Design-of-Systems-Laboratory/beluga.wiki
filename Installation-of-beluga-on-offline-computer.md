@@ -30,10 +30,17 @@ Installation of beluga on offline computer
     b. If desired, setup virtual environment in folder:
     ```
     $ python -m venv .
-    $ Scripts\activate.bat
+    ```
+    Activate virtual environment on Windows:
+    ```
+    $ Scripts/activate.bat
+    ```
+    Activate virtual environment on Linux/macOS:
+    ```
+    $ source bin/activate.bat
     ```
 
     c. Navigate into beluga folder and run:
     ```
     $ pip install -e . --no-index --find-links ..\packages\
-    ``
+    ```
