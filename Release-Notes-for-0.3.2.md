@@ -1,6 +1,6 @@
 These are the release notes for beluga 0.3.2.
 
-beluga 0.3.2 has not been released.
+beluga 0.3.2 was released on 8/21/2019.
 
 ## Highlights
 
