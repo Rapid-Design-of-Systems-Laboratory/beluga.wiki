@@ -4,15 +4,15 @@ beluga 0.3.2 was released on 8/21/2019.
 
 ## Highlights
 
-* [#198](../../issues/198) Added some support for computation of analytical jacobians via `'analytical_jacobian' : True` in `optim_options`.
+* [#98](../../issues/98) Time is now adjoined as a state in the BVP.
 
 * [#103](../../issues/103) Added support for numerical calculation of the control law.
 
-* [#196](../../issues/196) Fixed issue where epsilon-trig strategy output returned trigonomerized control instead of the original control.
-
 * [#113](../../issues/113) Added an `initial_helper` option in `beluga.solve`
 
-* [#98](../../issues/98) Time is now adjoined as a state in the BVP.
+* [#196](../../issues/196) Fixed issue where epsilon-trig strategy output returned trigonomerized control instead of the original control.
+
+* [#198](../../issues/198) Added some support for computation of analytical jacobians via `'analytical_jacobian' : True` in `optim_options`.
 
 ## Backwards compatibility breaks and deprecations
 
