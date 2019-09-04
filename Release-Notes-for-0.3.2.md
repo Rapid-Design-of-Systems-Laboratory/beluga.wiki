@@ -22,5 +22,4 @@ beluga 0.3.2 was released on 8/21/2019.
 
 ## Changes
 
-* module
-  * submodule
+No significant changes to modules or submodules.
