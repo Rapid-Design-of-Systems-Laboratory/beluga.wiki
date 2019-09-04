@@ -6,7 +6,7 @@ beluga 0.3.3 has not been released.
 
 * Added [Rayleigh oscillator](../../tree/master/examples/Oscillators/Rayleigh) (modified van der Pol oscillator) as an example.
 
-* highlight 2
+* [#193](../../issues/193) Organized examples into subfolders by discipline.
 
 ## Backwards compatibility breaks and deprecations
 
