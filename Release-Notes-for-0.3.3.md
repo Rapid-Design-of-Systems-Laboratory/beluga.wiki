@@ -12,15 +12,26 @@ beluga 0.3.3 has not been released.
 
 * [#200](../../issues/200) Logging's DEBUG output displays more useful information.
 
+* [#201](../../issues/201) Changed optimlib to follow a composable-style of constructing the BVP.
+
 * [#207](../../issues/207) Test cases now include example problems.
 
 ## Backwards compatibility breaks and deprecations
 
-- Deprecate item 1
+- Path constraints no longer use:
+
+```
+ocp.constraints.path(...)
+```
+
+Definition. Path constraints are now defined by using:
+
+```
+ocp.path_constraint(...)
+```
 
 - Deprecate item 2
 
 ## Changes
 
-* module
-  * submodule
+* optimlib: Major changes on how problems are constructed internally. Inputs and outputs still reflect versions <= 3.2 for the most part.
