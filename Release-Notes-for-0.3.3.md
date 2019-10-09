@@ -30,7 +30,7 @@ Definition. Path constraints are now defined by using:
 ocp.path_constraint(...)
 ```
 
-- Deprecate item 2
+- Names of OCPs are no longer supported. Change: `OCP('my name')` to `OCP()` when initializing an OCP object.
 
 ## Changes
 
