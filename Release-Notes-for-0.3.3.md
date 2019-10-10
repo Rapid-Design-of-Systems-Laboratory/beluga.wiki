@@ -16,6 +16,8 @@ beluga 0.3.3 has not been released.
 
 * [#207](../../issues/207) Test cases now include example problems.
 
+* [#211](../../issues/211) Added explicit check of the cost functions units.
+
 ## Backwards compatibility breaks and deprecations
 
 - Path constraints no longer use:
