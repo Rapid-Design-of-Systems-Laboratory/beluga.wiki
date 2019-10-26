@@ -6,6 +6,8 @@ beluga 0.3.3 has not been released.
 
 * Added [Rayleigh oscillator](../tree/master/examples/Oscillators/Rayleigh) (modified van der Pol oscillator) as an example.
 
+* [#126](../issues/126) [#127](../issues/127) Added some support for dimension reduction.
+
 * [#184](../issues/184) "diffyg" method is now tested at the same rigor as the standard "indirect" method.
 
 * [#193](../issues/193) Organized examples into subfolders by discipline.
