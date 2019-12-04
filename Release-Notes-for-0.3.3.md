@@ -1,10 +1,12 @@
 These are the release notes for beluga 0.3.3.
 
-beluga 0.3.3 has not been released.
+beluga 0.3.2 was released on 12/04/2019.
 
 ## Highlights
 
 * Added [Rayleigh oscillator](../tree/master/examples/Oscillators/Rayleigh) (modified van der Pol oscillator) as an example.
+
+* Added [Spacecraft detumbling](../tree/master/examples/Astrodynamics/Detumble as an example.
 
 * [#126](../issues/126) [#127](../issues/127) Added some support for dimension reduction.
 
