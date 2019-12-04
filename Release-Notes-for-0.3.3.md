@@ -6,7 +6,7 @@ beluga 0.3.2 was released on 12/04/2019.
 
 * Added [Rayleigh oscillator](../tree/master/examples/Oscillators/Rayleigh) (modified van der Pol oscillator) as an example.
 
-* Added [Spacecraft detumbling](../tree/master/examples/Astrodynamics/Detumble as an example.
+* Added [Spacecraft detumbling](../tree/master/examples/Astrodynamics/Detumble) as an example.
 
 * [#126](../issues/126) [#127](../issues/127) Added some support for dimension reduction.
 
