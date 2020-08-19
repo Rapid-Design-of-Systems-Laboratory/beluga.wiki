@@ -10,7 +10,7 @@ beluga 0.3.4 has not been released.
 
 ## Backwards compatibility breaks and deprecations
 
-* TBD
+* Removed `constraints()` object within `OCP`. This has been replaced with `initial_constraint()` and `terminal_constraint()`.
 
 ## Changes
 
