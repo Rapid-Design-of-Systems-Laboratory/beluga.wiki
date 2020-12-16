@@ -37,10 +37,10 @@ Installation of beluga on offline computer
     ```
     Activate virtual environment on Linux/macOS:
     ```
-    $ source bin/activate.bat
+    $ source bin/activate
     ```
 
     c. Navigate into beluga folder and run:
     ```
-    $ pip install -e . --no-index --find-links ..\packages\
+    $ pip install -e . --no-index --find-links ../packages/
     ```
